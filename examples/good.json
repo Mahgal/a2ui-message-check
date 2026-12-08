@@ -1,0 +1,34 @@
+{
+  "surface": {
+    "id": "checkout-surface",
+    "components": [
+      {
+        "id": "welcome",
+        "type": "text",
+        "text": "Welcome back, Mahgal."
+      },
+      {
+        "id": "pay-btn",
+        "type": "button",
+        "label": "Pay $12.00",
+        "accessibilityLabel": "Pay 12 dollars now",
+        "action": {
+          "type": "submit-payment",
+          "target": "checkout",
+          "confirmation": true
+        }
+      },
+      {
+        "id": "email-field",
+        "type": "input",
+        "name": "email",
+        "label": "Email address"
+      },
+      {
+        "id": "note",
+        "type": "text",
+        "text": "A receipt will be sent to your email."
+      }
+    ]
+  }
+}

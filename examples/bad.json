@@ -1,0 +1,36 @@
+{
+  "surface": {
+    "id": "checkout-surface",
+    "components": [
+      {
+        "id": "welcome",
+        "type": "text",
+        "text": ""
+      },
+      {
+        "id": "delete-btn",
+        "type": "button",
+        "action": {
+          "type": "delete",
+          "target": "account"
+        }
+      },
+      {
+        "id": "mystery",
+        "type": "carousel-3d",
+        "items": [
+          "a",
+          "b"
+        ]
+      },
+      {
+        "id": "email-field",
+        "type": "input",
+        "name": "email"
+      }
+    ]
+  },
+  "metadata": {
+    "apiKey": "sk-live-9f8K2mQ7xR4tYvW1zA"
+  }
+}

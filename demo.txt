@@ -1,0 +1,13 @@
+a2ui-message-check 0.1.0 -- --demo fixture
+
+Findings (6)
+------------------------------------------------------------------------
+1. [low] [empty-text] $.surface.components[0].text: text component has empty text; it renders as a blank hole  Fix: fill in the text, or remove the component
+2. [medium] [missing-label] $.surface.components[1]: button has an action but no label or accessible label; screen reader users hear only "button"  Fix: add "label": "..." and "accessibilityLabel": "..."
+3. [high] [destructive-no-confirmation] $.surface.components[1].action: destructive action 'delete' runs with no confirmation step; one bad agent turn deletes data or charges money  Fix: add "confirmation": true (or a confirmation object with a message) to the action
+4. [medium] [unknown-component-type] $.surface.components[2].type: unknown component type 'carousel-3d'; the renderer may drop it or render a fallback  Fix: check the A2UI 1.0 component list and replace it with a known type, or remove the component
+5. [medium] [form-field-missing-label] $.surface.components[3]: input field 'email' has no label; users cannot tell what to type  Fix: add "label": "..." describing the field
+6. [high] [secret-in-payload] $.metadata.apiKey: field 'apiKey' holds a value that looks like a live credential (sk-live-***); secrets must never travel in a UI message  Fix: remove the secret from the message; fetch it server-side or pass a reference instead
+
+Summary: 6 finding(s) -- high: 2, medium: 3, low: 1
+Result: 6 issue(s) found
